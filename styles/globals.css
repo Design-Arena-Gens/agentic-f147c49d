@@ -1,0 +1,18 @@
+:root{
+  --teal:#0f7f87;
+  --deep-cyan:#073a40;
+  --gold:#f3c15b;
+  --text:#e9fbff;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:linear-gradient(180deg,var(--teal),var(--deep-cyan));color:var(--text);}
+
+.page{position:relative;min-height:100vh;overflow:hidden}
+
+.content{position:absolute;z-index:2;top:8vh;left:6vw;}
+.title{margin:0;font-size:clamp(36px,6vw,80px);line-height:1.05;background:linear-gradient(90deg,#a9fff7,#fff1c9);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.25));}
+.subtitle{margin-top:8px;font-size:clamp(14px,2.2vw,20px);opacity:.9}
+
+.scene-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
